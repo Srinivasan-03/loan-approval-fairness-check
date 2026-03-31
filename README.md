@@ -1,2 +1,1 @@
-# loan-approval-fairness-check
-Bias detection in loan approval using ensemble machine learning (MATLAB).
+This project implements a bias detection framework for a loan approval system using MATLAB. A synthetic dataset is generated with features such as gender, age, and income, and a bagged ensemble model is trained to predict loan approvals. The model's fairness is analyzed using feature importance and visualization techniques to identify potential bias, particularly with respect to gender. This repository demonstrates how machine learning models can be evaluated for ethical risks and bias in decision-making systems.
